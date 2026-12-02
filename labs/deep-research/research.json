@@ -1,0 +1,83 @@
+{
+  "as_of": "2026-12-02",
+  "scope": "Five requested companies across optical interconnect, neuromorphic edge AI, and gate-model quantum computing. USD unless stated.",
+  "method": {
+    "source_priority": "SEC and ASX filings, then company releases and product pages; company technical claims are labeled and are not independent benchmarks.",
+    "financial_rules": "Revenue, customer receipts, orders, remaining performance obligations, funding, and cash are distinct. Private companies do not publish comparable quarterly financials.",
+    "quantum_like": "A scenario state vector holds several possible futures in view. It is a decision aid, not a quantum computation or a forecast. Watch gates update evidence status; no probabilities are invented.",
+    "comparability": "IonQ and Rigetti sell different quantum systems; BrainChip sells neuromorphic edge AI; Ayar Labs and Lightmatter target optical interconnect. Financial magnitude alone is not a cross-company ranking."
+  },
+  "companies": [
+    {
+      "id": "ayar", "name": "Ayar Labs", "domain": "Optical I/O", "ownership": "private", "technology": "Co-packaged optical I/O using TeraPHY chiplets and SuperNova external lasers; moves data between processors, rather than computing with light.",
+      "latest_period": "2026 disclosures; no public quarterly statements", "revenue_usd_m": null, "cash_usd_m": null,
+      "commercial": "Raised $650 million primary capital in 2026. Wiwynn invested; AMD, Intel, MediaTek, NVIDIA and others are strategic backers. Funding and ecosystem participation do not establish customer revenue.",
+      "engineering": "TeraPHY page specifies 8 Tbps bidirectional per chiplet, 10 ns chiplet latency and BER below 1e-12; specifications are preliminary. TSMC COUPE-based demonstration and OCP integrated optical compute demo were announced.",
+      "production": "Company says capital supports transition to high-volume manufacturing and validation; publicly disclosed shipment volume, yield and revenue were not found.",
+      "evidence": [
+        {"date":"2026-09-10","kind":"financing","status":"reported","detail":"2026 primary capital raised reached $650m after an additional $150m; separate Wiwynn investment disclosed.","source":"https://ayarlabs.com/news/ayar-labs-expands-2026-funding-to-650-million/"},
+        {"date":"2026-06-02","kind":"sales channel","status":"announced","detail":"Joined NVIDIA NVLink Fusion ecosystem; compatibility and future joint customer validation described, without disclosed purchase volume.","source":"https://ayarlabs.com/news/ayar-labs-joins-nvidia-nvlink-fusion-ecosystem-to-bring-co-packaged-optics-to-rack-scale-ai-infrastructure"},
+        {"date":"2026-11","kind":"engineering","status":"demonstrated","detail":"TSMC COUPE-based accelerator connectivity demo described as over 100 Tbps per accelerator; system demonstration is not fleet deployment.","source":"https://ayarlabs.com/news/ayar-labs-wins-demo-of-the-year-award-at-2026-tsmc-north-america-technology-symposium/"},
+        {"date":"2026-12-02","kind":"product specification","status":"company claim","detail":"TeraPHY advertised at 8 Tbps bidirectional, 10 ns chiplet latency, BER below 1e-12; preliminary specs.","source":"https://ayarlabs.com/teraPHY"}
+      ],
+      "watch": ["Named customer design wins with contractual quantities", "Qualification yield and field reliability", "Volume shipments and recognized revenue", "System-level power and cost measured against copper or pluggable optics"]
+    },
+    {
+      "id": "lightmatter", "name": "Lightmatter", "domain": "Optical interconnect", "ownership": "private", "technology": "Passage photonic interconnect, Guide laser engine, vClick optical attachment; current commercial emphasis is moving data around AI systems.",
+      "latest_period": "2026 disclosures; no public quarterly statements", "revenue_usd_m": null, "cash_usd_m": null,
+      "commercial": "GUC and Flex collaborations plus standards and rack ecosystem activity. No public quarterly revenue or customer shipment volume located. Last disclosed major funding in reviewed company release index was the $400m Series D in 2024.",
+      "engineering": "Company reports 1.6 Tbps per fiber sampling with Qualcomm SerDes, Guide DR 51.2 Tbps module design, and open rack 204.8 Tbps switch validation platform.",
+      "production": "October 2026 Flex switch is explicitly a production validation system; XPU tray is a proof of concept. These are meaningful integration steps, not proof of volume production.",
+      "evidence": [
+        {"date":"2026-01-26","kind":"sales channel","status":"announced","detail":"GUC partnership to bring commercial Passage 3D CPO solutions to hyperscalers; no order value disclosed.","source":"https://lightmatter.com/press-release/lightmatter-and-guc-partner-to-produce-co-packaged-optics-cpo-solutions-for-ai-hyperscalers/"},
+        {"date":"2026-03-11","kind":"engineering","status":"sampling","detail":"Passage and Qualcomm SerDes reported 1.6 Tbps per fiber; customer sampling, not disclosed production shipments.","source":"https://lightmatter.com/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/"},
+        {"date":"2026-05-21","kind":"engineering","status":"announced","detail":"Guide DR laser NIC designed for 51.2 Tbps bandwidth and liquid-cooled rack integration.","source":"https://lightmatter.com/press-release/lightmatter-unveils-guide-dr-industry-first-liquid-cooled-laser-nic-that-quadruples-rack-density/"},
+        {"date":"2026-10-12","kind":"production","status":"validation","detail":"Flex 204.8 Tbps CPO switch tray is a production validation platform; separate 102.4 Tbps four-XPU tray is proof of concept.","source":"https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/"},
+        {"date":"2024-10-16","kind":"financing","status":"reported","detail":"$400m Series D announced; historical financing, not 2026 revenue.","source":"https://lightmatter.com/press-releases/"}
+      ],
+      "watch": ["Transition of validation trays to customer production", "Disclosed paid design wins and shipment volumes", "Laser lifetime, connector serviceability and thermal yield", "Independent system-level energy per bit and total cost"]
+    },
+    {
+      "id": "brainchip", "name": "BrainChip", "domain": "Neuromorphic edge AI", "ownership": "public: ASX BRN", "technology": "Akida event-based neuromorphic inference silicon and IP; Sequora IP targets on-device generative workloads. It is electronic, not photonic or quantum computing.",
+      "latest_period": "quarter ended 2026-09-30; half-year ended 2026-06-30", "revenue_usd_m": null, "cash_usd_m": 16.4,
+      "commercial": "Q3 customer cash receipts were $0.273m, not GAAP revenue. H1 recognized revenue was $1.223m, including $0.614m licenses, $0.110m product and $0.499m development services. Parsons received its initial 10,000 chips; Onsor 2,000; Neuromorphyx 1,200.",
+      "engineering": "About 20,000 further AKD1500 chips arrived in September. Sequora IP released in October and available on FPGA. AKD2500 tape-out targeted December 2026; samples projected Q3 2027.",
+      "production": "Chips are physically available and customer allocations disclosed. End-customer sell-through and royalty scale are not established. Company reports about 3.95 quarters of funding based on Appendix 4C.",
+      "evidence": [
+        {"date":"2026-06-30","kind":"financial","status":"reported","detail":"H1 revenue $1.223m, up 19% year over year; net loss $12.016m.","source":"https://investor.brainchip.com/wp-content/uploads/2026/09/2026-08-26-June-2026-half-yearly-report.pdf"},
+        {"date":"2026-09-30","kind":"financial","status":"reported","detail":"Q3 cash $16.4m; customer receipts $0.273m; net operating cash outflow $4.313m; approximately 3.95 quarters of funding disclosed.","source":"https://investor.brainchip.com/wp-content/uploads/2026/10/QAR_Q3_2026_Final.pdf"},
+        {"date":"2026-09-30","kind":"production","status":"shipped","detail":"Parsons received 10,000 AKD1500 chips, Onsor 2,000, Neuromorphyx 1,200; company received roughly 20,000 chips in September.","source":"https://investor.brainchip.com/wp-content/uploads/2026/10/QAR_Q3_2026_Final.pdf"},
+        {"date":"2026-10","kind":"engineering","status":"released","detail":"Sequora IP commercially released and FPGA evaluation available; customer traction unquantified.","source":"https://investor.brainchip.com/wp-content/uploads/2026/10/QAR_Q3_2026_Final.pdf"}
+      ],
+      "watch": ["December 2026 tape-outs for EdgeAI, Frontgrade and AKD2500", "Q4 customer receipts versus operating outflow", "Repeat chip orders and production deployments", "Royalty timing and any capital raise"]
+    },
+    {
+      "id": "ionq", "name": "IonQ", "domain": "Trapped-ion quantum", "ownership": "public: NYSE IONQ", "technology": "Trapped-ion gate-model quantum systems, quantum networking/sensing/security and acquired SkyWater semiconductor foundry.",
+      "latest_period": "quarter ended 2026-09-30", "revenue_usd_m": 173.831, "cash_usd_m": 1662.4,
+      "commercial": "Q3 consolidated revenue $173.831m: IonQ Platform $90.315m and newly acquired SkyWater external revenue $83.516m. $1.168bn remaining performance obligations include funded and unfunded firm orders. Full-year revenue guidance $505m-$515m is forward looking.",
+      "engineering": "Company reports global Tempo deployments and advancement to DARPA QBI Stage C. NVIDIA Superion 256 on-premise deployment is announced, not counted here as completed delivery. Performance claims need independent workload benchmarks.",
+      "production": "SkyWater acquisition closed July 31, adding existing foundry capacity. Q3 consolidated growth includes acquired revenue; $1.662bn cash/investments at Sep 30 plus $1.99bn October equity proceeds are separate dates.",
+      "evidence": [
+        {"date":"2026-09-30","kind":"financial","status":"filed","detail":"Q3 revenue $173.831m; platform $90.315m; SkyWater external $83.516m; 9-month operating loss $1.0418bn.","source":"https://www.sec.gov/Archives/edgar/data/1824920/000119312526449829/ionq-20260930.htm"},
+        {"date":"2026-09-30","kind":"sales","status":"filed","detail":"Remaining performance obligations $1.168bn, including funded and unfunded firm orders; about half expected to become revenue within 12 months.","source":"https://www.sec.gov/Archives/edgar/data/1824920/000119312526449829/ionq-20260930.htm"},
+        {"date":"2026-09-30","kind":"financing","status":"filed","detail":"$1.6624bn cash and investments at quarter-end; separate $1.990bn equity offering completed in October.","source":"https://www.sec.gov/Archives/edgar/data/1824920/000119312526449829/ionq-20260930.htm"},
+        {"date":"2026-11-05","kind":"engineering","status":"company claim","detail":"DARPA QBI Stage C selection and announced NVIDIA Superion 256 on-premise system.","source":"https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Record-3Q26-Revenues-and-Raises-FY2026-Guidance-to-505---515-Million-as-Backlog-Grows-to-1-2-Billion/"}
+      ],
+      "watch": ["Organic platform growth excluding acquisitions", "RPO conversion into recognized revenue and cash", "Independent application benchmarks and error-corrected capability", "Acquisition integration and operating cash use"]
+    },
+    {
+      "id": "rigetti", "name": "Rigetti", "domain": "Superconducting quantum", "ownership": "public: NASDAQ RGTI", "technology": "Superconducting gate-model processors built from chiplets, cloud access and on-premise systems; unlike the optical firms, photonics is not the compute modality.",
+      "latest_period": "quarter ended 2026-09-30", "revenue_usd_m": 1.411, "cash_usd_m": 497.1,
+      "commercial": "Q3 revenue $1.411m versus $1.947m year earlier; nine-month revenue $10.949m. $8.4m C-DAC 108-qubit purchase order is expected to support Q4 revenue if customer acceptance occurs. 2026 outlook of about $20m is conditional.",
+      "engineering": "Company reports Cepheus-1-108Q median two-qubit gate fidelity 99.5% on internal testing; 12 nine-qubit chiplets. Target for mid-2028 is 300+ qubits and about 99.7% median two-qubit fidelity.",
+      "production": "108-qubit system accessible via cloud; C-DAC on-premise deployment targeted Q4 2026. $100m Commerce agreement is up-to milestone-based R&D support, not booked sales.",
+      "evidence": [
+        {"date":"2026-09-30","kind":"financial","status":"filed","detail":"Q3 revenue $1.411m, operating loss $33.186m, cash/investments $497.1m, no debt.","source":"https://investors.rigetti.com/static-files/9b467972-add6-4d8b-8809-bfb86c91ea17"},
+        {"date":"2026-11-10","kind":"engineering","status":"internal test","detail":"108-qubit system reported 99.5% median two-qubit gate fidelity; internal measure and not application-level quantum advantage.","source":"https://investors.rigetti.com/news-releases/news-release-details/rigetti-computing-reports-third-quarter-2026-financial-results"},
+        {"date":"2026-01","kind":"sales","status":"purchase order","detail":"$8.4m C-DAC order for 108-qubit system; Q4 recognition subject to customer acceptance.","source":"https://investors.rigetti.com/static-files/9b467972-add6-4d8b-8809-bfb86c91ea17"},
+        {"date":"2026-09-04","kind":"financing","status":"agreement","detail":"Up to $100m U.S. Commerce CHIPS R&D award with equity condition and milestones; distinct from customer revenue.","source":"https://investors.rigetti.com/static-files/9b467972-add6-4d8b-8809-bfb86c91ea17"}
+      ],
+      "watch": ["C-DAC installation, acceptance and revenue recognition", "Quarterly revenue diversification beyond individual systems", "Independent fidelity and useful-workload benchmarks", "R&D spend against technical milestones"]
+    }
+  ]
+}
